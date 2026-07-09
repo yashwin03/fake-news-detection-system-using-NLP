@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../.ipynb_checkpoints"
+		},
+		{
+			"path": "../__pycache__"
+		},
+		{
+			"path": "../dataset"
+		},
+		{
+			"path": "../Images"
+		},
+		{
+			"path": "../static"
+		},
+		{
+			"path": "."
+		}
+	]
+}

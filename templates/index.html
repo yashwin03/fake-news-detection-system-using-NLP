@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fake News Detection</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: #f1f5f9;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 900px;
+            background: white;
+            padding: 50px;
+            border-radius: 24px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 52px;
+            color: #0f172a;
+            margin-bottom: 18px;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #64748b;
+            line-height: 1.8;
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 12px;
+            font-weight: 600;
+            color: #0f172a;
+            font-size: 18px;
+        }
+        
+        input {
+            width: 100%;
+            padding: 18px;
+            border-radius: 16px;
+            border: 1px solid #cbd5e1;
+            outline: none;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        
+        input:focus {
+            border-color: #0f172a;
+            box-shadow: 0 0 0 4px rgba(15, 23, 42, 0.08);
+        }
+        
+        .btn {
+            width: 100%;
+            padding: 18px;
+            border: none;
+            border-radius: 16px;
+            background: #0f172a;
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        .btn:hover {
+            background: #1e293b;
+            transform: translateY(-2px);
+        }
+        
+        .info {
+            margin-top: 40px;
+            padding: 25px;
+            background: #f8fafc;
+            border-radius: 18px;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .info h2 {
+            margin-bottom: 15px;
+            color: #0f172a;
+        }
+        
+        .info p {
+            color: #475569;
+            line-height: 1.8;
+        }
+        
+        @media(max-width:768px) {
+            .container {
+                padding: 30px;
+            }
+            h1 {
+                font-size: 38px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📰 Fake News Detection</h1>
+
+        <p class="subtitle">
+
+            Detect misinformation using Machine Learning, TF-IDF Vectorization, Passive Aggressive Classification, and Google Fact Check API.
+
+        </p>
+
+        <form action="/predict" method="POST">
+
+            <div class="form-group">
+
+                <label>Enter News Headline</label>
+
+                <input type="text" name="news" placeholder="Enter news headline here..." required>
+
+            </div>
+
+            <button type="submit" class="btn">
+
+            Analyze News
+
+        </button>
+
+        </form>
+
+        <div class="info">
+
+            <h2>About This Project</h2>
+
+            <p>
+                This system combines Machine Learning predictions, NLP preprocessing, TF-IDF vectorization, and real-time fact verification using Google Fact Check API to identify fake and misleading news content.
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
